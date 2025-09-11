@@ -1,0 +1,1 @@
+INSERT INTO "users" ("id", "name", "email", "email_verified_at", "password", "remember_token", "created_at", "updated_at") VALUES (1, 'John Doe', 'john.doe@gmail.com', NULL, '$2y$12$t0h1waXFhLKXs1TxzWZ6Eeg/LctO5bb0JMEmvmpLDRadDYAMBMGUi', NULL, '2025-09-08 12:19:16', '2025-09-08 12:19:16');
